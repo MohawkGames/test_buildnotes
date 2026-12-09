@@ -1,0 +1,43 @@
+Old World test branch update 1.0.85906 Test 2026-12-09
+
+Design
+
+Any elephant unit can be used to trigger the Elephant in Elephantine achievement
+
+
+UI
+
+Religion panel shows religion prereqs inline
+Time to development shown on map for Hamlets, Villages and Slums
+Added notification for timed reminders
+Disabled tutorial events in Game of the Week
+Game settings show the active player’s current succession gender and order in parenthesis if random
+Switching map scripts in the setup screen no longer resets common map options
+Worker filter text tweaks
+Update Piye dynasty description to reflect the current ability (Enlisting)
+Updated text of Chop 10 Vegetation goal
+20 Specialists ambition tier is now higher so it is not offered at the same time as the 10 Specialists ambition
+
+
+Bugs Fixed
+
+Potential Steam Input double trigger fix
+Fixed some cases of AltGr getting stuck being registered as pressed
+Fixed minimizing decisions sometimes not updating UI
+Fixed decisions not restoring when clicking minimized header
+Fixed resources from unowned DLC showing in Precious Resource concept helptext
+Fixed tile visual effects sometimes invalidating replay data
+Fixed Agnatic succession gender help text typo
+Fixed map search icon appearing when minimap is hidden
+Fixed shortfall notification incorrectly showing when ALT-clicking to build a road
+Fixed possible errors in network games with 1 human player
+Fixed team color applying to Pearls material
+Fixed memory leak in map search
+Fixed AI effectCity value for unlocking units
+Fixed DLC potentially getting disabled when rerolling game in Game of the Week
+Fixed some mirror map city site symmetry issues
+Fixed pathfinder issues
+Fixed allied units not showing Cancel Action Queued button
+Naval unit ambition no longer offered on maps with no water
+Heroes of the Aegean scenario 3 Thessaly marriage fix
+Event fixes
