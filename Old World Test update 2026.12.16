@@ -1,0 +1,34 @@
+Old World test branch update 1.0.85995 Test 2026-12-16
+
+Design
+
+Breaking a peace treaty now requires having been at peace for at least 5 turns
+Increased distance factor of tile buying cost
+Max level units on XP improvements convert the XP to training, just like other XP sources do
+
+
+Programming
+
+Added support for the AI to favor specific hurry build types. AI is more willing to hurry with money and less likely to hurry with civics
+Pathfinder simplification
+Performance improvements for unit widgets
+
+
+UI
+
+Added tile terrain, height, and vegetation to map search
+Laws Screen centering
+Rerolling a Game of the Week map also rerolls any nation not available with the currently active DLC
+Moved the wake all and pass all hotkey information out of the cycle button tooltip
+Disabled sharpening on interpolated portraits
+
+
+Bugs Fixed
+
+Fixed intermittent queued movement issues
+Fixed queued team actions not subtracting orders from active player
+Fixed active player check for some unit queued actions
+Fixed 'Alexander the who?' achievement not triggering in some cases
+Fixed city naming clash between random picks and family FirstCityName (possible for Tamil)
+Fixed temporary suitor issue and disabled divorce mission in Heroes of the Aegean scenario 3
+Event fixes
